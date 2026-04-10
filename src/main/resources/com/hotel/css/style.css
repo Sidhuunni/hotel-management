@@ -1,0 +1,610 @@
+/* ═══════════════════════════════════════════════════════
+   Grand Hotel Management System — Premium Stylesheet
+   Palette: Deep Navy · Gold · Violet · Emerald
+   ═══════════════════════════════════════════════════════ */
+
+/* ── Root Variables ─────────────────────────────────── */
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-font-size: 13px;
+    -color-primary:      #1a1a2e;
+    -color-primary-mid:  #16213e;
+    -color-primary-light:#0f3460;
+    -color-accent:       #7c3aed;
+    -color-gold:         #f5a623;
+    -color-gold-light:   #ffd166;
+    -color-success:      #059669;
+    -color-success-dark: #047857;
+    -color-danger:       #dc2626;
+    -color-danger-dark:  #b91c1c;
+    -color-bg:           #f0f2f5;
+    -color-surface:      #ffffff;
+    -color-border:       #e2e8f0;
+    -color-text:         #1e293b;
+    -color-text-light:   #64748b;
+    -color-text-muted:   #94a3b8;
+}
+
+/* ── Root Pane ───────────────────────────────────────── */
+.root-pane {
+    -fx-background-color: -color-bg;
+}
+
+/* ══════════════════════════════════════════════════════
+   NAVIGATION BAR
+   ══════════════════════════════════════════════════════ */
+.nav-bar {
+    -fx-background-color: linear-gradient(to right, #4338ca, #3730a3, #312e81);
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.45), 10, 0, 0, 3);
+}
+
+.nav-title {
+    -fx-text-fill: #ffd166;
+    -fx-font-size: 19px;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(three-pass-box, rgba(245,166,35,0.5), 6, 0, 0, 0);
+}
+
+.nav-subtitle {
+    -fx-text-fill: #94a3b8;
+    -fx-font-size: 13px;
+}
+
+.nav-info {
+    -fx-text-fill: #cbd5e1;
+    -fx-font-size: 11px;
+}
+
+/* ══════════════════════════════════════════════════════
+   LOGIN SCREEN
+   ══════════════════════════════════════════════════════ */
+.login-header {
+    -fx-background-color: linear-gradient(to bottom right, #4338ca, #312e81);
+    -fx-padding: 24 0 24 0;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.4), 8, 0, 0, 3);
+}
+
+.hotel-title {
+    -fx-text-fill: #ffd166;
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(three-pass-box, rgba(245,166,35,0.5), 8, 0, 0, 0);
+}
+
+.hotel-subtitle {
+    -fx-text-fill: #94a3b8;
+    -fx-font-size: 13px;
+    -fx-font-style: italic;
+}
+
+.login-tabs {
+    -fx-tab-min-width: 160px;
+}
+
+.inner-tabs {
+    -fx-tab-min-width: 100px;
+}
+
+.login-form {
+    -fx-background-color: #ffffff;
+    -fx-padding: 20;
+}
+
+/* ══════════════════════════════════════════════════════
+   STATS BAR
+   ══════════════════════════════════════════════════════ */
+.stats-bar {
+    -fx-background-color: linear-gradient(to right, #4338ca, #3730a3);
+    -fx-padding: 0;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 6, 0, 0, 2);
+}
+
+.stat-card {
+    -fx-padding: 16 12 16 12;
+    -fx-background-color: transparent;
+    -fx-border-color: rgba(255,255,255,0.08);
+    -fx-border-width: 0 1 0 0;
+}
+
+.stat-card.stat-green {
+    -fx-background-color: linear-gradient(to bottom, #065f46, #047857);
+}
+
+.stat-card.stat-red {
+    -fx-background-color: linear-gradient(to bottom, #9b1c2e, #be1e3a);
+}
+
+.stat-card.stat-blue {
+    -fx-background-color: linear-gradient(to bottom, #4a1078, #6d28d9);
+}
+
+.stat-card.stat-gold {
+    -fx-background-color: linear-gradient(to bottom, #92400e, #b45309);
+}
+
+.stat-label {
+    -fx-text-fill: rgba(255,255,255,0.65);
+    -fx-font-size: 9px;
+    -fx-font-weight: bold;
+}
+
+.stat-value {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 2, 0, 0, 1);
+}
+
+/* ══════════════════════════════════════════════════════
+   TAB PANE
+   ══════════════════════════════════════════════════════ */
+.main-tabs {
+    -fx-tab-min-width: 120px;
+    -fx-tab-max-width: 200px;
+}
+
+.main-tabs .tab-header-background {
+    -fx-background-color: linear-gradient(to right, #4338ca, #3730a3);
+}
+
+.main-tabs .tab-header-area .tab {
+    -fx-background-color: transparent;
+    -fx-padding: 10 18 10 18;
+}
+
+.main-tabs .tab-header-area .tab:selected {
+    -fx-background-color: linear-gradient(to bottom, #ffffff, #f8fafc);
+}
+
+.main-tabs .tab-label {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #94a3b8;
+}
+
+.main-tabs .tab-header-area .tab:selected .tab-label {
+    -fx-text-fill: #1a1a2e;
+}
+
+.main-tabs .tab-header-area .tab:hover .tab-label {
+    -fx-text-fill: #ffd166;
+}
+
+/* ══════════════════════════════════════════════════════
+   CONTENT AREAS
+   ══════════════════════════════════════════════════════ */
+.tab-content {
+    -fx-background-color: #ffffff;
+    -fx-padding: 18;
+}
+
+.form-panel {
+    -fx-background-color: linear-gradient(to bottom, #f8fafc, #f1f5f9);
+    -fx-padding: 22;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 0 0 0 1;
+}
+
+/* ══════════════════════════════════════════════════════
+   LABELS
+   ══════════════════════════════════════════════════════ */
+.panel-title {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1a1a2e;
+    -fx-padding: 0 0 4 0;
+}
+
+.form-section-title {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1a1a2e;
+}
+
+.form-label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #374151;
+    -fx-min-width: 100px;
+}
+
+.hint-label {
+    -fx-text-fill: #94a3b8;
+    -fx-font-size: 11px;
+    -fx-font-style: italic;
+}
+
+/* ══════════════════════════════════════════════════════
+   FORM INPUTS
+   ══════════════════════════════════════════════════════ */
+.form-input {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 7 11 7 11;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.05), 2, 0, 0, 1);
+}
+
+.form-input:focused {
+    -fx-border-color: #7c3aed;
+    -fx-effect: dropshadow(three-pass-box, rgba(124,58,237,0.2), 6, 0, 0, 0);
+}
+
+.form-input:hover {
+    -fx-border-color: #a78bfa;
+}
+
+/* ══════════════════════════════════════════════════════
+   BUTTONS
+   ══════════════════════════════════════════════════════ */
+.btn-primary {
+    -fx-background-color: linear-gradient(to bottom, #7c3aed, #6d28d9);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 9 22 9 22;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(109,40,217,0.4), 6, 0, 0, 2);
+}
+
+.btn-primary:hover {
+    -fx-background-color: linear-gradient(to bottom, #8b5cf6, #7c3aed);
+    -fx-effect: dropshadow(three-pass-box, rgba(109,40,217,0.55), 8, 0, 0, 3);
+}
+
+.btn-primary:pressed {
+    -fx-background-color: linear-gradient(to bottom, #5b21b6, #4c1d95);
+}
+
+.btn-primary-small {
+    -fx-background-color: linear-gradient(to bottom, #7c3aed, #6d28d9);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 6 15 6 15;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(109,40,217,0.35), 4, 0, 0, 2);
+}
+
+.btn-primary-small:hover {
+    -fx-background-color: linear-gradient(to bottom, #8b5cf6, #7c3aed);
+}
+
+.btn-success {
+    -fx-background-color: linear-gradient(to bottom, #059669, #047857);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 9 22 9 22;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(4,120,87,0.4), 6, 0, 0, 2);
+}
+
+.btn-success:hover {
+    -fx-background-color: linear-gradient(to bottom, #10b981, #059669);
+    -fx-effect: dropshadow(three-pass-box, rgba(4,120,87,0.55), 8, 0, 0, 3);
+}
+
+.btn-success:pressed {
+    -fx-background-color: linear-gradient(to bottom, #065f46, #064e3b);
+}
+
+.btn-danger {
+    -fx-background-color: linear-gradient(to bottom, #dc2626, #b91c1c);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 9 22 9 22;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(185,28,28,0.4), 6, 0, 0, 2);
+}
+
+.btn-danger:hover {
+    -fx-background-color: linear-gradient(to bottom, #ef4444, #dc2626);
+    -fx-effect: dropshadow(three-pass-box, rgba(185,28,28,0.55), 8, 0, 0, 3);
+}
+
+.btn-danger:pressed {
+    -fx-background-color: linear-gradient(to bottom, #991b1b, #7f1d1d);
+}
+
+.btn-danger-small {
+    -fx-background-color: linear-gradient(to bottom, #dc2626, #b91c1c);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 6 15 6 15;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(185,28,28,0.35), 4, 0, 0, 2);
+}
+
+.btn-danger-small:hover {
+    -fx-background-color: linear-gradient(to bottom, #ef4444, #dc2626);
+}
+
+.btn-nav {
+    -fx-background-color: rgba(255,255,255,0.10);
+    -fx-text-fill: #e2e8f0;
+    -fx-font-weight: bold;
+    -fx-padding: 6 15 6 15;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+    -fx-border-color: rgba(255,255,255,0.15);
+    -fx-border-radius: 5;
+    -fx-border-width: 1;
+}
+
+.btn-nav:hover {
+    -fx-background-color: rgba(255,255,255,0.20);
+    -fx-text-fill: #ffd166;
+}
+
+/* ══════════════════════════════════════════════════════
+   TABLE VIEW
+   ══════════════════════════════════════════════════════ */
+.table-view {
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.07), 6, 0, 0, 2);
+}
+
+.table-view .column-header-background {
+    -fx-background-color: linear-gradient(to right, #4338ca, #3730a3);
+    -fx-background-radius: 8 8 0 0;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-padding: 10 6 10 6;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #ffd166;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+}
+
+.table-view .filler {
+    -fx-background-color: linear-gradient(to right, #3730a3, #4338ca);
+}
+
+.table-row-cell {
+    -fx-border-color: transparent transparent #f1f5f9 transparent;
+    -fx-border-width: 0 0 1 0;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #fafbfc;
+}
+
+.table-row-cell:even {
+    -fx-background-color: #ffffff;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: linear-gradient(to right, #ede9fe, #f5f3ff);
+    -fx-border-color: #c4b5fd;
+}
+
+.table-row-cell:selected .text {
+    -fx-fill: #4c1d95;
+}
+
+.table-row-cell:hover {
+    -fx-background-color: linear-gradient(to right, #fef3c7, #fffbeb);
+}
+
+/* ══════════════════════════════════════════════════════
+   SUMMARY BOX
+   ══════════════════════════════════════════════════════ */
+.summary-box {
+    -fx-background-color: linear-gradient(to bottom right, #ede9fe, #f5f3ff);
+    -fx-border-color: #c4b5fd;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 14;
+    -fx-effect: dropshadow(three-pass-box, rgba(109,40,217,0.12), 4, 0, 0, 1);
+}
+
+.summary-title {
+    -fx-font-weight: bold;
+    -fx-text-fill: #6d28d9;
+    -fx-font-size: 11px;
+}
+
+.summary-text {
+    -fx-text-fill: #1e293b;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+/* ══════════════════════════════════════════════════════
+   RECEIPT AREA — border/radius only; text colour is
+   set via setStyle() in Java for reliable rendering.
+   ══════════════════════════════════════════════════════ */
+.receipt-area {
+    -fx-font-family: "Courier New", Courier, monospace;
+    -fx-font-size: 13px;
+    -fx-border-color: #a3e635;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 6, 0, 0, 2);
+}
+
+.receipt-area:focused {
+    -fx-border-color: #86efac;
+}
+
+/* ══════════════════════════════════════════════════════
+   SEPARATOR
+   ══════════════════════════════════════════════════════ */
+.separator {
+    -fx-padding: 6 0 6 0;
+}
+
+/* ══════════════════════════════════════════════════════
+   COMBO BOX
+   ══════════════════════════════════════════════════════ */
+.combo-box {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.05), 2, 0, 0, 1);
+}
+
+.combo-box:focused {
+    -fx-border-color: #7c3aed;
+    -fx-effect: dropshadow(three-pass-box, rgba(124,58,237,0.2), 6, 0, 0, 0);
+}
+
+.combo-box:hover {
+    -fx-border-color: #a78bfa;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #a78bfa;
+    -fx-border-radius: 6;
+    -fx-effect: dropshadow(three-pass-box, rgba(109,40,217,0.2), 8, 0, 0, 3);
+}
+
+.combo-box-popup .list-view .list-cell:hover {
+    -fx-background-color: #ede9fe;
+}
+
+.combo-box-popup .list-view .list-cell:selected {
+    -fx-background-color: linear-gradient(to right, #7c3aed, #6d28d9);
+    -fx-text-fill: white;
+}
+
+/* ══════════════════════════════════════════════════════
+   DATE PICKER
+   ══════════════════════════════════════════════════════ */
+.date-picker {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+}
+
+.date-picker:focused {
+    -fx-border-color: #7c3aed;
+}
+
+.date-picker .arrow-button {
+    -fx-background-color: linear-gradient(to bottom, #7c3aed, #6d28d9);
+    -fx-background-radius: 0 5 5 0;
+}
+
+.date-picker .arrow-button .arrow {
+    -fx-background-color: white;
+}
+
+/* ══════════════════════════════════════════════════════
+   SCROLLBAR
+   ══════════════════════════════════════════════════════ */
+.scroll-bar:horizontal .track,
+.scroll-bar:vertical .track {
+    -fx-background-color: #f1f5f9;
+    -fx-background-radius: 4;
+}
+
+.scroll-bar:horizontal .thumb,
+.scroll-bar:vertical .thumb {
+    -fx-background-color: linear-gradient(to bottom, #a78bfa, #7c3aed);
+    -fx-background-radius: 4;
+}
+
+.scroll-bar:horizontal .thumb:hover,
+.scroll-bar:vertical .thumb:hover {
+    -fx-background-color: linear-gradient(to bottom, #c4b5fd, #8b5cf6);
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-background-color: #e2e8f0;
+    -fx-background-radius: 3;
+}
+
+/* ══════════════════════════════════════════════════════
+   LOGIN TAB PANE OVERRIDES
+   ══════════════════════════════════════════════════════ */
+.login-tabs .tab-header-area .tab {
+    -fx-background-color: #f1f5f9;
+    -fx-padding: 8 20 8 20;
+}
+
+.login-tabs .tab-header-area .tab:selected {
+    -fx-background-color: linear-gradient(to bottom, #4338ca, #312e81);
+}
+
+.login-tabs .tab-header-area .tab:selected .tab-label {
+    -fx-text-fill: #ffd166;
+}
+
+.login-tabs .tab-header-area .tab .tab-label {
+    -fx-text-fill: #374151;
+    -fx-font-weight: bold;
+}
+
+.inner-tabs .tab-header-area .tab {
+    -fx-background-color: #e2e8f0;
+    -fx-padding: 6 16 6 16;
+}
+
+.inner-tabs .tab-header-area .tab:selected {
+    -fx-background-color: linear-gradient(to bottom, #6d28d9, #7c3aed);
+}
+
+.inner-tabs .tab-header-area .tab:selected .tab-label {
+    -fx-text-fill: white;
+}
+
+.inner-tabs .tab-header-area .tab .tab-label {
+    -fx-text-fill: #4b5563;
+    -fx-font-weight: bold;
+}
+
+/* ══════════════════════════════════════════════════════
+   SPLIT PANE DIVIDER
+   ══════════════════════════════════════════════════════ */
+.split-pane > .split-pane-divider {
+    -fx-background-color: linear-gradient(to bottom, #c4b5fd, #7c3aed, #c4b5fd);
+    -fx-padding: 0 1 0 1;
+}
+
+/* ══════════════════════════════════════════════════════
+   DIALOG / ALERT
+   ══════════════════════════════════════════════════════ */
+.dialog-pane {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #c4b5fd;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(three-pass-box, rgba(109,40,217,0.25), 12, 0, 0, 4);
+}
+
+.dialog-pane .header-panel {
+    -fx-background-color: linear-gradient(to right, #4338ca, #312e81);
+    -fx-background-radius: 10 10 0 0;
+}
+
+.dialog-pane .header-panel .label {
+    -fx-text-fill: #ffd166;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+}
+
+.dialog-pane .button-bar .button {
+    -fx-background-color: linear-gradient(to bottom, #7c3aed, #6d28d9);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+
+.dialog-pane .button-bar .button:hover {
+    -fx-background-color: linear-gradient(to bottom, #8b5cf6, #7c3aed);
+}

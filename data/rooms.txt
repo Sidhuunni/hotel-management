@@ -1,0 +1,10 @@
+# roomId|type|pricePerDay|available
+101|Single|1500.0|true
+102|Single|1500.0|false
+103|Double|2500.0|true
+104|Double|2500.0|true
+105|Deluxe|4500.0|true
+106|Deluxe|4500.0|false
+107|Single|1800.0|true
+108|Double|3000.0|true
+110|Single|1600.0|true

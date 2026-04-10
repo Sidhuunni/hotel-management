@@ -1,0 +1,6 @@
+# billId|bookingId|customerId|customerName|roomId|roomType|days|pricePerDay|total|generatedAt
+1|1|1|sidharth|101|Single|1|1500.0|1500.0|2026-04-08 23:11:09
+2|2|1|sidharth|107|Single|1|1800.0|1800.0|2026-04-09 11:12:48
+3|3|3|ehehhe|104|Double|1|2500.0|2500.0|2026-04-09 11:20:21
+4|5|4|adarsh|103|Double|1|2500.0|2500.0|2026-04-09 23:41:19
+5|7|5|rishi|107|Single|4|1800.0|7200.0|2026-04-10 10:12:27

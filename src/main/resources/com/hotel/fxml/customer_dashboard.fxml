@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.hotel.controller.CustomerDashboardController"
+            styleClass="root-pane" prefWidth="1100" prefHeight="700">
+
+    <!-- TOP NAV BAR -->
+    <top>
+        <HBox styleClass="nav-bar" alignment="CENTER_LEFT" spacing="12">
+            <padding><Insets top="12" right="20" bottom="12" left="20"/></padding>
+            <Label text="🏨 Grand Hotel" styleClass="nav-title"/>
+            <Separator orientation="VERTICAL"/>
+            <VBox spacing="2">
+                <Label fx:id="welcomeLabel" text="Welcome!" styleClass="nav-subtitle"/>
+                <HBox spacing="12">
+                    <Label fx:id="customerIdLabel" text=""  styleClass="nav-info"/>
+                    <Label fx:id="customerPhoneLabel" text="" styleClass="nav-info"/>
+                </HBox>
+            </VBox>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button text="🔄 Refresh" onAction="#handleRefresh" styleClass="btn-nav"/>
+            <Button text="🚪 Logout" onAction="#handleLogout" styleClass="btn-danger-small"/>
+        </HBox>
+    </top>
+
+    <!-- MAIN TABS -->
+    <center>
+        <TabPane tabClosingPolicy="UNAVAILABLE" styleClass="main-tabs">
+
+            <!-- ── BOOK A ROOM TAB ─────────────────────────────── -->
+            <Tab text="  🛏 Book a Room  ">
+                <SplitPane dividerPositions="0.62">
+
+                    <!-- Available Rooms -->
+                    <VBox spacing="10" styleClass="tab-content">
+                        <Label text="Available Rooms" styleClass="panel-title"/>
+
+                        <!-- Filters -->
+                        <HBox spacing="12" alignment="CENTER_LEFT">
+                            <Label text="Type:" styleClass="form-label"/>
+                            <ComboBox fx:id="filterTypeCombo" prefWidth="120"/>
+                            <Label text="Max Price (₹):" styleClass="form-label"/>
+                            <TextField fx:id="maxPriceField" promptText="Any" prefWidth="90" styleClass="form-input"/>
+                            <Button text="🔍 Search" onAction="#handleSearchRooms" styleClass="btn-primary-small"/>
+                        </HBox>
+
+                        <TableView fx:id="availableRoomsTable" VBox.vgrow="ALWAYS">
+                            <columns>
+                                <TableColumn fx:id="colAvRoomId"    text="Room #"      prefWidth="80"/>
+                                <TableColumn fx:id="colAvRoomType"  text="Type"        prefWidth="100"/>
+                                <TableColumn fx:id="colAvRoomPrice" text="Price/Day (₹)" prefWidth="140"/>
+                                <TableColumn fx:id="colAvRoomStatus" text="Status"     prefWidth="100"/>
+                            </columns>
+                            <placeholder><Label text="No available rooms"/></placeholder>
+                        </TableView>
+                        <Label text="💡 Click a room to auto-fill the booking form" styleClass="hint-label"/>
+                    </VBox>
+
+                    <!-- Booking Form -->
+                    <VBox spacing="16" styleClass="tab-content form-panel">
+                        <Label text="Booking Details" styleClass="panel-title"/>
+
+                        <GridPane hgap="12" vgap="14">
+                            <Label text="Room #:" GridPane.rowIndex="0" GridPane.columnIndex="0" styleClass="form-label"/>
+                            <TextField fx:id="bookRoomIdField" promptText="Room number" GridPane.rowIndex="0" GridPane.columnIndex="1"
+                                       prefWidth="180" styleClass="form-input"/>
+
+                            <Label text="Check-In:" GridPane.rowIndex="1" GridPane.columnIndex="0" styleClass="form-label"/>
+                            <DatePicker fx:id="checkInPicker" onAction="#handleDateChanged" GridPane.rowIndex="1" GridPane.columnIndex="1"
+                                        prefWidth="180"/>
+
+                            <Label text="Check-Out:" GridPane.rowIndex="2" GridPane.columnIndex="0" styleClass="form-label"/>
+                            <DatePicker fx:id="checkOutPicker" onAction="#handleDateChanged" GridPane.rowIndex="2" GridPane.columnIndex="1"
+                                        prefWidth="180"/>
+                        </GridPane>
+
+                        <VBox styleClass="summary-box" spacing="4">
+                            <Label text="Booking Summary" styleClass="summary-title"/>
+                            <Label fx:id="bookingSummaryLabel" text="Select a room and dates above"
+                                   styleClass="summary-text" wrapText="true"/>
+                        </VBox>
+
+                        <Button text="✅  Confirm Booking" onAction="#handleBookRoom"
+                                styleClass="btn-success" prefWidth="220"/>
+                    </VBox>
+                </SplitPane>
+            </Tab>
+
+            <!-- ── MY BOOKINGS TAB ──────────────────────────────── -->
+            <Tab text="  📋 My Bookings  ">
+                <SplitPane dividerPositions="0.60">
+                    <VBox spacing="10" styleClass="tab-content">
+                        <Label text="My Booking History" styleClass="panel-title"/>
+                        <TableView fx:id="myBookingsTable" VBox.vgrow="ALWAYS">
+                            <columns>
+                                <TableColumn fx:id="colMyBkId"       text="Booking #" prefWidth="90"/>
+                                <TableColumn fx:id="colMyBkRoom"     text="Room #"    prefWidth="80"/>
+                                <TableColumn fx:id="colMyBkCheckIn"  text="Check-In"  prefWidth="130"/>
+                                <TableColumn fx:id="colMyBkCheckOut" text="Check-Out" prefWidth="130"/>
+                                <TableColumn fx:id="colMyBkStatus"   text="Status"    prefWidth="120"/>
+                            </columns>
+                            <placeholder><Label text="No bookings yet"/></placeholder>
+                        </TableView>
+                        <Label text="💡 Click a booking to auto-fill checkout" styleClass="hint-label"/>
+                    </VBox>
+
+                    <!-- Checkout + Bill -->
+                    <VBox spacing="16" styleClass="tab-content form-panel">
+                        <Label text="Check Out" styleClass="panel-title"/>
+                        <HBox spacing="10" alignment="CENTER_LEFT">
+                            <TextField fx:id="checkoutBkIdField" promptText="Booking ID" prefWidth="140" styleClass="form-input"/>
+                            <Button text="🏁 Check Out" onAction="#handleCheckOut" styleClass="btn-primary"/>
+                        </HBox>
+
+                        <Separator/>
+                        <Label text="Your Bill Receipt" styleClass="panel-title"/>
+                        <TextArea fx:id="billArea" editable="false" VBox.vgrow="ALWAYS"
+                                  styleClass="receipt-area" wrapText="true"
+                                  promptText="Your receipt will appear here after checkout..."/>
+                    </VBox>
+                </SplitPane>
+            </Tab>
+        </TabPane>
+    </center>
+</BorderPane>

@@ -1,0 +1,6 @@
+# customerId|name|phone|email|idProof
+1|sidharth|1234354325|sid@gmail.com|
+2|1123|9958839331|dev@gmail.com|
+3|ehehhe|1234567891|heheh@gmail.com|
+4|adarsh|9764478901|adarsh@gmail.com|
+5|rishi|1234456789|rishi@gmail.com|
